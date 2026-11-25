@@ -1,0 +1,57 @@
+.radio-srt-player {
+  --rp-bg: #fff; --rp-ink: #172b38; --rp-muted: #637582; --rp-line: #dce5e9;
+  --rp-accent: #126b78; --rp-active: #e9f5f3; --rp-soft: #f5f8fa;
+  box-sizing: border-box; color: var(--rp-ink); background: var(--rp-bg);
+  border: 1px solid var(--rp-line); border-radius: 18px; padding: 24px;
+  margin: 28px 0; font-family: system-ui, -apple-system, "Noto Sans SC", sans-serif;
+  line-height: 1.65; box-shadow: 0 8px 30px #172b3808; color-scheme: light;
+}
+.radio-srt-player *, .radio-srt-player *::before, .radio-srt-player *::after { box-sizing: border-box; }
+.radio-srt-player .rp-kicker { font-size: 12px; letter-spacing: .12em; color: var(--rp-accent); font-weight: 700; }
+.rp-heading {padding: 0 0 0 0 !important;}
+.radio-srt-player .rp-heading h3 { margin: 5px 0 20px; font: 650 22px/1.4 system-ui, sans-serif; color: var(--rp-ink); }
+.radio-srt-player audio { display: block; width: 100%; margin: 0; }
+.radio-srt-player .rp-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin: 16px 0 12px; }
+.radio-srt-player button, .radio-srt-player select { font: inherit; font-size: 13px; }
+.radio-srt-player .rp-toolbar button, .radio-srt-player [data-retry], .radio-srt-player select {
+  border: 1px solid var(--rp-line); border-radius: 8px; background: var(--rp-bg); color: var(--rp-ink);
+  padding: 6px 11px; min-height: 36px; cursor: pointer; box-shadow: none; text-transform: none; letter-spacing: normal;
+}
+.radio-srt-player [data-play-toggle] { background: var(--rp-accent) !important; color: #fff !important; border-color: var(--rp-accent) !important; min-width: 64px; }
+.radio-srt-player .rp-toolbar label { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; margin: 0; color: var(--rp-muted); }
+.radio-srt-player .rp-follow { margin-left: auto !important; }
+.radio-srt-player input[type="checkbox"] { accent-color: var(--rp-accent); margin: 0 2px 0 0; width: 15px; height: 15px; }
+.radio-srt-player .rp-message { display: flex; align-items: center; gap: 8px; min-height: 27px; }
+.radio-srt-player [data-status] { margin: 0 0 8px; color: var(--rp-muted); font-size: 12px; }
+.radio-srt-player .rp-captions {
+  list-style: none; padding: 8px; margin: 0; max-height: 26rem; overflow: auto;
+  background: var(--rp-soft); border: 1px solid var(--rp-line); border-radius: 12px;
+  overscroll-behavior: contain; scrollbar-gutter: stable;
+}
+.radio-srt-player .rp-captions:empty { display: none; }
+.radio-srt-player .rp-captions li { margin: 0; padding: 0; list-style: none; border-left: 3px solid transparent; border-radius: 7px; }
+.radio-srt-player .rp-cue {
+  display: grid; grid-template-columns: 5.3em minmax(0, 1fr); gap: 10px; width: 100%;
+  text-align: left; padding: 14px 12px; border: 0; border-radius: 5px; color: var(--rp-ink);
+  background: transparent; cursor: pointer; line-height: 1.75; box-shadow: none; text-transform: none;
+}
+.radio-srt-player .rp-cue-time { font: 12px/1.9 ui-monospace, monospace; color: var(--rp-muted); padding-top: 1px; }
+.radio-srt-player .rp-cue-text { font-size: 15px; white-space: pre-line; overflow-wrap: anywhere; }
+.radio-srt-player .rp-captions li.is-current { background: var(--rp-active); border-left-color: var(--rp-accent); }
+.radio-srt-player .is-current .rp-cue-text { font-weight: 650; }
+.radio-srt-player .rp-cue:hover { background: var(--rp-active); }
+.radio-srt-player button:focus-visible, .radio-srt-player select:focus-visible, .radio-srt-player .rp-captions:focus-visible { outline: 2px solid var(--rp-accent); outline-offset: 2px; }
+.radio-srt-player .rp-links { display: flex; gap: 20px; margin-top: 14px; font-size: 12px; }
+.radio-srt-player .rp-links a { color: var(--rp-accent); text-decoration: underline; text-underline-offset: 3px; }
+.radio-srt-player [hidden] { display: none !important; }
+@media (max-width: 520px) {
+  .radio-srt-player { padding: 16px 12px; border-radius: 13px; }
+  .radio-srt-player .rp-heading h3 { font-size: 19px; }
+  .radio-srt-player .rp-follow { margin-left: 0 !important; }
+  .radio-srt-player .rp-cue { gap: 7px; padding: 11px 7px; grid-template-columns: 4.6em minmax(0, 1fr); }
+  .radio-srt-player .rp-captions { max-height: 22rem; padding: 4px; }
+}
+@media (prefers-color-scheme: dark) {
+  .radio-srt-player { --rp-bg: #18242c; --rp-ink: #e7eff3; --rp-muted: #a8bac5; --rp-line: #34454e; --rp-accent: #368c97; --rp-active: #203c41; --rp-soft: #142027; color-scheme: dark; }
+}
+@media (prefers-reduced-motion: reduce) { .radio-srt-player * { scroll-behavior: auto !important; } }

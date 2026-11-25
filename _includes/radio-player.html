@@ -1,0 +1,21 @@
+{% assign rp_audio = include.audio %}
+{% unless rp_audio contains '://' %}{% assign rp_audio = rp_audio | relative_url %}{% endunless %}
+{% assign rp_srt = include.srt %}
+{% unless rp_srt contains '://' %}{% assign rp_srt = rp_srt | relative_url %}{% endunless %}
+<link rel="stylesheet" href="{{ '/assets/css/radio-player.css' | relative_url }}">
+<section class="radio-srt-player" data-radio-player data-srt-url="{{ rp_srt | escape }}" aria-label="{{ include.title | default: '广播录音' | escape }}">
+  <header class="rp-heading"><h3>{{ include.title | default: '广播录音' | escape }}</h3></header>
+  <audio controls preload="metadata" src="{{ rp_audio | escape }}">你的浏览器不支持音频播放，请使用下方的录音链接。</audio>
+  <div class="rp-toolbar">
+    <button type="button" data-play-toggle>播放</button>
+    <button type="button" data-seek="-5" aria-label="后退五秒">−5 秒</button>
+    <button type="button" data-seek="5" aria-label="前进五秒">+5 秒</button>
+    <label>速度 <select data-speed aria-label="播放速度"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+    <label class="rp-follow"><input type="checkbox" data-follow checked> 自动跟随</label>
+  </div>
+  <div class="rp-message"><p data-status role="status">正在加载字幕…</p><button type="button" data-retry hidden>重试字幕</button></div>
+  <ol class="rp-captions" data-captions aria-label="同步字幕，点击片段可跳转" tabindex="0"></ol>
+  <div class="rp-links"><a href="{{ rp_audio | escape }}" download>录音文件</a><a href="{{ rp_srt | escape }}" download>SRT 字幕</a></div>
+  <noscript><p>启用 JavaScript 可显示同步字幕；音频播放和文件链接仍可使用。</p></noscript>
+</section>
+<script defer src="{{ '/assets/js/radio-player.js' | relative_url }}"></script>
