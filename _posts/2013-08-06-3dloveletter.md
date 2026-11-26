@@ -24,7 +24,7 @@ share: yes
 
 #### 立体情书
 
-<a class="fancybox" rel="gallary1" href="https://cdn.jsdelivr.net/gh/dustincys/cn@assets/CkNRhNC.gif" title="立体情书"><img src="https://cdn.jsdelivr.net/gh/dustincys/cn@assets/CkNRhNC.gif" alt="立体情书"/></a>
+<a class="fancybox" rel="gallary1" href="https://cdn.jsdelivr.net/gh/dustincys/cn@assets/CkNRhNC.gif" title="立体情书"><img src="https://github.com/dustincys/image-archive/releases/download/2026-11/img-b9a4e08baf6b60b8dbd3a719f6eb950229bdcbe156156f47439ef2e4553061fd.gif" alt="立体情书"/></a>
 
 或者动态的：
 

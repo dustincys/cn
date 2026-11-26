@@ -28,9 +28,9 @@ share: no
 
 屏幕截图：
 
-|![s1](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/screenshot-2020-04-27%5B00%3A16%5D.jpg)|![s2](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/Screenshot%20from%202020-04-27%2000-22-12.png)|![s3](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/screenshot-2020-04-27%5B00%3A19%5D.jpg)|
+|![s1](https://github.com/dustincys/image-archive/releases/download/2026-11/img-3e318aa8eb034154858ab0c7436b51560b1e533e1c32c6bf325b2060babc5976.jpg)|![s2](https://github.com/dustincys/image-archive/releases/download/2026-11/img-841d0e0d136e2d4fbffd26774b27c2b48086eef5cc46037450554cb03256c335.png)|![s3](https://github.com/dustincys/image-archive/releases/download/2026-11/img-8caf3fe9b1ca8a33b600a2dae4cf1cb51ca094896d4e29aff046de853a973ae8.jpg)|
 |-|-|-|
-|![s4](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/screenshot-2020-04-27%5B00%3A20%5D.jpg)|![s5](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/screenshot-2020-04-27%5B00%3A23%5D.jpg)|![s6](https://raw.githubusercontent.com/dustincys/hifvwm/screenshots/screenshot-2020-04-27%5B00%3A24%5D.jpg)|
+|![s4](https://github.com/dustincys/image-archive/releases/download/2026-11/img-47547473ca0f04228b6acf734c1cbde7c723cb73e3aa09b8f3dfc6a47e5e1937.jpg)|![s5](https://github.com/dustincys/image-archive/releases/download/2026-11/img-1ba85d1af253c93461e0d46ba462ad84c68621307405a6c0bf309ebb2617ac6f.jpg)|![s6](https://github.com/dustincys/image-archive/releases/download/2026-11/img-e3ac312ca360cd1d80be3dbacbfefe0cc0ffdabad3568f889d656fdcb2278114.jpg)|
 
 ## 听广播
 

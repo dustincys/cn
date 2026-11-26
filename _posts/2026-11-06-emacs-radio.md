@@ -34,7 +34,7 @@ toc: yes
 
 那就不如自己做一个。于是有了 [emacs-radio](https://github.com/dustincys/emacs-radio)——一个放在Emacs里的网络收音机。既然手机App不可靠，就在自己最顺手的编辑器里听。一边写代码、写邮件，一边听着英文广播；想歇歇脑子，就切到新闻、音乐，或者听一段评书。昨日重现，仿佛回到小时候一边听广播一边写作业的时光，多美好。
 
-<img src="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/icon/EmacsRadioIcon.png" alt="Emacs Radio 图标" width="128" style="box-shadow:none;">
+<img src="https://github.com/dustincys/image-archive/releases/download/2026-11/img-9f4be645aa5483f1fc28c2dae5fee4926139a0f47905f76a6e5573a20b0c57ba.png" alt="Emacs Radio 图标" width="128" style="box-shadow:none;">
 
 下面是演示视频：
 
@@ -108,11 +108,11 @@ sudo apt install ffmpeg mpv
 
 `M-x emacs-radio` 弹出来的 Helm 电台列表长这样，按播放次数从高到低排，常听的台自然浮在最上面：
 
-<a class="fancybox" rel="emacs-radio" href="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/radio_station.png" title="电台列表"><img src="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/radio_station.png" alt="电台列表" /></a>
+<a class="fancybox" rel="emacs-radio" href="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/radio_station.png" title="电台列表"><img src="https://github.com/dustincys/image-archive/releases/download/2026-11/img-35da6c6a6a8db44cb7c1275b6f29d3e46cce92585d6ac4a0ca05ae8e54416e34.png" alt="电台列表" /></a>
 
 播放时，mode-line 上会多出一小段随音量起伏的绿色波形——它不是花架子，而是通过 mpv 的 `astats` 滤镜实时算出来的响度包络；左键点一下就能暂停：
 
-<a class="fancybox" rel="emacs-radio" href="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/status_line.png" title="mode-line 状态与波形"><img src="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/status_line.png" alt="mode-line 状态与波形" /></a>
+<a class="fancybox" rel="emacs-radio" href="https://cdn.jsdelivr.net/gh/dustincys/emacs-radio@main/screenshot/status_line.png" title="mode-line 状态与波形"><img src="https://github.com/dustincys/image-archive/releases/download/2026-11/img-1f0bcd8e2bfd5a23674221925844f25afe66edf344a775772ece0aa35e572d88.png" alt="mode-line 状态与波形" /></a>
 
 ## 几个贴心的地方
 
@@ -124,3 +124,4 @@ sudo apt install ffmpeg mpv
 ## 写在最后
 
 广播这东西，妙就妙在它"单向、同时、简单、方便"的朴素劲儿——没有握手、没有推送、没有算法，一台机器一片天，谁都能听。小时候拧旋钮听俄罗斯的远东电台是这种感觉，读博士时听轻松调频也是这种感觉；如今土电话勾起了话头，我买了德生 PL-330，又在 Emacs 里攒出这么个 [emacs-radio](https://github.com/dustincys/emacs-radio)，绕了一大圈，说到底还是想把这股劲儿留住：拧开，就响。
+
