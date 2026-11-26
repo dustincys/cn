@@ -10,7 +10,7 @@ toc: no
 ---
 
 有一天在网上看到一个新闻很有感触，其中的插图是一对父女一起做了一对纸恐龙。
-<a class="fancybox" rel="gallery1" href="https://p8.itc.cn/images01/20211013/2293417ae1f94b18b47cc20348f102b8.jpeg" title="纸恐龙"><img src="https://github.com/dustincys/image-archive/releases/download/2026-11/img-160d034cde9766735dfeb239cfee4f95bc741f89ac9e9ef81da2c4fe13e330ad.jpg" alt="纸恐龙" /></a>
+<a class="fancybox" rel="gallery1" href="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-160d034cde9766735dfeb239cfee4f95bc741f89ac9e9ef81da2c4fe13e330ad.jpg" title="纸恐龙"><img src="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-160d034cde9766735dfeb239cfee4f95bc741f89ac9e9ef81da2c4fe13e330ad.jpg" alt="纸恐龙" /></a>
 其实这就是最好的教育，不需要任何语言。
 哲学中的说法就是：“真理无法用语言表达”。
 钓鱼爱好者的乐趣是钓鱼，而不是吃鱼。
