@@ -9,7 +9,7 @@ share: yes
 toc: no
 ---
 
-<a class="fancybox" rel="gallery1" href="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-97d32d6b4199881e96d4cbdf3dac3f0099a5a3bbd5b6e1a1078030445e9ee675.jpg" title="林黛玉"><img src="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-97d32d6b4199881e96d4cbdf3dac3f0099a5a3bbd5b6e1a1078030445e9ee675.jpg" alt="林黛玉" /></a>
+<a class="fancybox" rel="gallery1" href="https://media.yanshuoc.workers.dev/2026-11/img-97d32d6b4199881e96d4cbdf3dac3f0099a5a3bbd5b6e1a1078030445e9ee675.jpg" title="林黛玉"><img src="https://media.yanshuoc.workers.dev/2026-11/img-97d32d6b4199881e96d4cbdf3dac3f0099a5a3bbd5b6e1a1078030445e9ee675.jpg" alt="林黛玉" /></a>
 
 书呆一度认为林黛玉是：
 

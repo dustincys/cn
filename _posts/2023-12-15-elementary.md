@@ -10,7 +10,7 @@ toc: no
 ---
 
 
-<a class="fancybox" rel="gallery1" href="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-4d43d7e4799f4871fd79d5f18e02ca0a409f9792b7f4d764f3f00c9fd76eecf3.png" title="南通小学试卷"><img src="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-4d43d7e4799f4871fd79d5f18e02ca0a409f9792b7f4d764f3f00c9fd76eecf3.png" alt="南通小学试卷" /></a>
+<a class="fancybox" rel="gallery1" href="https://media.yanshuoc.workers.dev/2026-11/img-4d43d7e4799f4871fd79d5f18e02ca0a409f9792b7f4d764f3f00c9fd76eecf3.png" title="南通小学试卷"><img src="https://media.yanshuoc.workers.dev/2026-11/img-4d43d7e4799f4871fd79d5f18e02ca0a409f9792b7f4d764f3f00c9fd76eecf3.png" alt="南通小学试卷" /></a>
 
 
 推广这个题目的条件，设被绕圈的大圆半径为$$a$$，内小圆半径为$$b$$，外圆半径为$$c$$，只有一个限定条件：$$a > b$$。

@@ -10,7 +10,7 @@ toc: no
 
 ---
 
-<a class="fancybox" rel="gallery1" href="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-4539548fe6aa47697b915512f4d707d51a0d171385ab03307537025b8a997bd4.gif" title="求心里阴影面积"><img src="https://ghfast.top/https://github.com/dustincys/image-archive/releases/download/2026-11/img-4539548fe6aa47697b915512f4d707d51a0d171385ab03307537025b8a997bd4.gif" alt="求心里阴影面积" /></a>
+<a class="fancybox" rel="gallery1" href="https://media.yanshuoc.workers.dev/2026-11/img-4539548fe6aa47697b915512f4d707d51a0d171385ab03307537025b8a997bd4.gif" title="求心里阴影面积"><img src="https://media.yanshuoc.workers.dev/2026-11/img-4539548fe6aa47697b915512f4d707d51a0d171385ab03307537025b8a997bd4.gif" alt="求心里阴影面积" /></a>
 
 强迫症不是天生的，或者说没有凭空蹦出来的强迫症倒霉孩子。
 
