@@ -36,7 +36,7 @@ toc: no
 当年的中央人民广播电台，如今改叫中国之声，只有《小喇叭》的旋律没有变。
 {% include radio-player.html
    title="中国之声-20261126-200155-802797"
-   audio="/2026-11/radio-20261126-200155-2b9b0bc7d7ba900e9f6c49ba.mp3"
+   audio="https://media.yanshuo.site/2026-11/radio-20261126-200155-2b9b0bc7d7ba900e9f6c49ba.mp3"
    srt="https://cdn.jsdelivr.net/gh/dustincys/radio-archive@main/transcripts/2026-11/radio-20261126-200155-2b9b0bc7d7ba900e9f6c49ba.srt"
 %}
 
