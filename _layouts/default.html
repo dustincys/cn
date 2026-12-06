@@ -1,113 +1,44 @@
 <!DOCTYPE html>
-<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us" >
+<html lang="zh-CN">
   <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-    <meta name="author" content="{{ site.author }}" />
-    <title>{{ page.title }} | {{ site.author }}</title>
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/slick/slick.css"/>
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/slick/slick-theme.css"/>
-    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/favicon.ico">
-    <link href="{{ site.url }}/feed/" rel="alternate" title="{{ site.author }}" type="application/atom+xml" />
-    <link rel="stylesheet" type="text/css" media="screen and (min-width:850px)" href="/media/css/cnstyle.css"/>
-    <link rel="stylesheet" type="text/css" media="screen and (max-width:850px)" href="/media/css/cntinystyle.css"/>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/css/highlight.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="{{ site.author | escape }}">
+    <title>{{ page.title | escape }} | {{ site.author | escape }}</title>
+    <link rel="shortcut icon" href="{{ site.homepage }}/favicon.ico">
+    <link href="{{ '/feed.xml' | absolute_url }}" rel="alternate" title="{{ site.author | escape }}" type="application/atom+xml">
+    <link rel="stylesheet" href="{{ '/media/css/fonts.css' | relative_url }}">
+    <link rel="stylesheet" media="screen and (min-width:850px)" href="{{ '/media/css/cnstyle.css' | relative_url }}">
+    <link rel="stylesheet" media="screen and (max-width:850px)" href="{{ '/media/css/cntinystyle.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/media/css/highlight.css' | relative_url }}">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.4.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/js/jquery-latest.min.js"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/fancybox/source/jquery.fancybox.css?v=2.1.5" type="text/css" media="screen" />
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
-<script type="text/javascript">
-	$(document).ready(function() {
-		$(".fancybox").fancybox();
-	});
-</script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/js/go-top.js"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/dustincys/cn@gh-pages/media/js/classie.js"></script>
-<script>
- var _hmt = _hmt || [];
- (function() {
-     var hm = document.createElement("script");
-     hm.src = "https://hm.baidu.com/hm.js?cc44d1826ed36f471b8b26eb8d747618";
-     var s = document.getElementsByTagName("script")[0]; 
-     s.parentNode.insertBefore(hm, s);
- })();
-</script>
-</head>
+    <link rel="stylesheet" href="{{ '/media/fancybox/source/jquery.fancybox.css' | relative_url }}">
+    {% if content contains 'data-radio-player' %}
+    <link rel="stylesheet" href="{{ '/assets/css/radio-player.css' | relative_url }}">
+    {% endif %}
+    {% if page.bookcarousel %}
+    <link rel="stylesheet" href="{{ '/media/slick/slick.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/media/slick/slick-theme.css' | relative_url }}">
+    {% endif %}
+    <script src="{{ '/media/js/jquery-latest.min.js' | relative_url }}"></script>
+    <script src="{{ '/media/fancybox/source/jquery.fancybox.pack.js' | relative_url }}"></script>
+    <script src="{{ '/media/js/go-top.js' | relative_url }}"></script>
+    <script>
+      var _hmt = _hmt || [];
+      (function () {
+        var hm = document.createElement('script');
+        hm.src = 'https://hm.baidu.com/hm.js?cc44d1826ed36f471b8b26eb8d747618';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(hm, s);
+      })();
+    </script>
+  </head>
   <body class="cbp-spmenu-push">
-	      {% if page.matheq %}
-		{% include mathjax.md %}
-		{% endif %}
-
-        {{ content }}
-
-    <script>/* <![CDATA[ */
-(new GoTop()).init({
-	pageWidth		:600,
-	nodeId			:'go-top',
-	nodeWidth		:50,
-	distanceToBottom	:125,
-	hideRegionHeight	:130,
-        text			:'<i class="fa fa-angle-double-up fa-2x"></i>'
-});
-/* ]]> */</script>
-<script type="text/javascript">
-var showRightPush = document.getElementById( 'showRightPush' );
-var menu = document.getElementById( 'cbp-spmenu-s1' );
-var body = document.body;
-var contain = document.getElementById( 'container' );
-showRightPush.onclick = function() {
-	classie.toggle( this, 'active' );
-	classie.toggle( body, 'cbp-spmenu-push-toleft' );
-	classie.toggle( menu, 'cbp-spmenu-open' );
-	disableOther( 'showRightPush' );
-};
-$(document).click(function(event) {
-	if(!$(event.target).is('i')&&!$(event.target).is('nav')&& !$(event.target).is('button') && classie.has( menu,'cbp-spmenu-open'))
-	{
-		classie.toggle( showRightPush, 'active' );
-		classie.toggle( body, 'cbp-spmenu-push-toleft' );
-		classie.toggle( menu, 'cbp-spmenu-open' );
-	};
-	if(!$(event.target).is('i')&&!$(event.target).is('nav')&& !$(event.target).is('img')&& !$(event.target).is('button') && classie.has( menu,'cbp-spmenu-open'))
-	{
-		classie.toggle( menu, 'cbp-spmenu-open' );
-	};
-	if(!$(event.target).is('i')&&!$(event.target).is('nav')&& !$(event.target).is('img')&& !$(event.target).is('button') && classie.has( menu,'cbp-bigpage'))
-	{
-		classie.toggle( menu, 'cbp-bigpage' );
-		if ( classie.has( menu, 'cbp-bigpage' ) ){
-			var cof = jQuery("#container").offset().left;
-			if ( cof < 240) {
-				classie.add(contain, 'ccbp-bigpage' ); // add new class
-			}else{
-				classie.remove(contain, 'ccbp-bigpage' ) // remove class
-			}
-		}else{
-			classie.remove(contain, 'ccbp-bigpage' ); // remove class
-		}
-	};
-});
-$(function(){
-	$(document).keydown(function(e) {
-		if (e.target.nodeName.toUpperCase() != 'BODY') return;
-		if (e.which == 77){// M
-			classie.toggle( menu, 'cbp-bigpage' );
-			if ( classie.has( menu, 'cbp-bigpage' ) ){
-				var cof = jQuery("#container").offset().left;
-				if ( cof < 240) {
-					classie.add(contain, 'ccbp-bigpage' ); // add new class
-				}
-			}else{
-				classie.remove(contain, 'ccbp-bigpage' ); // remove class
-			}
-		}
-	});
-});
-function disableOther( button ) {
-	if( button !== 'showRightPush' ) {
-		classie.toggle( showRightPush, 'disabled' );
-	}
-}
-</script>
+    {% if page.matheq %}{% include mathjax.md %}{% endif %}
+    {{ content }}
+    <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+    {% if content contains 'data-radio-player' %}
+    <script defer src="{{ '/assets/js/radio-player.js' | relative_url }}"></script>
+    {% endif %}
   </body>
 </html>

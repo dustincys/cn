@@ -1,0 +1,32 @@
+<section class="meta">
+<span class="author">
+  <a href="{{ site.homepage }}">{{ site.author }}</a>
+</span>
+<span class="time">
+  /
+  <time datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date:"%Y-%m-%d" }}</time>
+</span>
+<br />
+<span class="license">
+在共享协议<a rel="license" href="https://creativecommons.org/licenses/by/3.0/deed.en_US">(CC)</a>下发布于
+</span>
+<br />
+{% if page.categories %}
+<span class="categories">
+类别：
+  {% for cat in page.categories %}
+  <a href="{{ '/categories/' | absolute_url }}#{{ cat }}" title="{{ cat }}">{{ cat }}</a>&nbsp;
+  {% endfor %}
+</span>
+<br />
+{% endif %}
+{% if page.tags %}
+<span class="tags">
+    标签：
+  {% for tag in page.tags %}
+  <a href="{{ '/tags/' | absolute_url }}#{{ tag }}" title="{{ tag }}">{{ tag }}</a>&nbsp;
+  {% endfor %}
+  中
+</span>
+{% endif %}
+</section>

@@ -1,166 +1,19 @@
 ---
 layout: default
 ---
-<div class="headline" >
-    <nav class="cbp-spmenu cbp-spmenu-vertical" id="cbp-spmenu-s1">
-	      <!-- <p><img class="miniAvata" src="//dustincys.github.io/media/avatar/mini.jpg" ></img></p> -->
-	      <a title="砚硕" id="myname" href="{{ site.url }}/">石见 石页</a>
-        <div id="titlepages">
-            <a title="博客" class="anav" href="{{ site.url }}/blog/">博客</a>
-            <a title="软件" class="anav" href="{{ site.url }}/software/">软件</a>
-            <a title="幻灯片" class="anav" href="{{ site.url }}/ppt/">幻灯片</a>
-            <a title="发表文章" class="anav" href="{{ site.url }}/publication/">发表文章</a>
-            <a title="链接" class="anav" href="{{ site.url }}/links/">链接</a>
-            <a title="书" class="anav" href="{{ site.url }}/book/">书</a>
-    </div>
-</nav>
-</div>
+{% include navigation.html %}
 <div id="container">
-<header>
-    <headertitle>{{ page.title }}</headertitle>
-    <hr class="style1"/>
-    <!-- body has the class "cbp-spmenu-push" -->
-    <div class="container">
-        <div class="main">
-            <section class="buttonset">
-                <!-- Class "cbp-spmenu-open" gets applied to menu and "cbp-spmenu-push-toleft" or "cbp-spmenu-push-toright" to the body -->
-                <button id="showRightPush"><i class="fa fa-bars"></i></button>
-            </section>
-        </div>
-    </div>
-</header>
-<div class="post" id="headofpost">
-    {% if page.toc %}
-    {% include toc.md %}
-    {% endif %}
+  {% include page-header.html %}
+  <div class="post" id="headofpost">
+    {% if page.toc %}{% include toc.md %}{% endif %}
     {{ content }}
-</div>
-{% if page.share %}
-<div id="baidusharebuttons" class="baidubutton">
-    <!-- {% include baidubutton.md %} -->
-<section class="meta">
-<span class="author">
-  <a href="https://dustincys.github.io">{{ site.author }}</a>
-</span>
-<span class="time">
-  /
-  <time datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date:"%Y-%m-%d" }}</time>
-</span>
-<br />
-<span class="license">
-在共享协议<a rel="license" href="https://creativecommons.org/licenses/by/3.0/deed.en_US">(CC)</a>下发布于
-</span>
-<br />
-{% if page.categories %}
-<span class="categories">
-类别：
-  {% for cat in page.categories %}
-  <a href="{{ site.url }}/categories/#{{ cat }}" title="{{ cat }}">{{ cat }}</a>&nbsp;
-  {% endfor %}
-</span>
-<br />
-{% endif %}
-{% if page.tags %}
-<span class="tags">
-    标签：
-  {% for tag in page.tags %}
-  <a href="{{ site.url }}/tags/#{{ tag }}" title="{{ tag }}">{{ tag }}</a>&nbsp;
-  {% endfor %}
-  中
-</span>
-{% endif %}
-</section>
-<!-- <div><span>不愿分享？也可<a class="fancybox" rel="donate" href="//dustincys.github.io/media/figure/donate.jpg" title="">捐赠</a>……</span></div> -->
-</div>
-{% assign isshare='1' %}
-{% else %}
-{% assign isshare='0' %}
-{% endif %}
-
-{% if page.comments %}
-{% include comment_giscus.md %}
-{% assign iscomments='1' %}
-{% else %}
-{% assign iscomments='0' %}
-{% endif %}
-
-<script type="text/javascript">
-	$(function(){
-		$(document).keydown(function(e) {
-			if (e.target.nodeName.toUpperCase() != 'BODY') return;
-			var url = false;
-			if (e.which == 37 || e.which == 72) {  // Left arrow and H
-				{% if page.previous %}
-				url = '{{ site.url }}{{ page.previous.url }}';
-				{% endif %}
-			}
-			else if (e.which == 39 || e.which == 76) {  // Right arrow and L
-				{% if page.next %}
-				url = '{{ site.url }}{{ page.next.url }}';
-				{% endif %}
-			}else if (e.which == 83){// S
-				  /* $("#baidusharebuttons").show(); */
-				url = '{{site.url}}{{page.url}}#baidusharebuttons';
-			}else if (e.which == 67){// C
-				  /* $("#comment_thread").show(); */
-				  url = '{{site.url}}{{page.url}}#comment_thread';
-			}else if (e.which == 80){// P
-				  /* $("#baidusharebuttons").hide(); */
-				  /* $("#comment_thread").hide(); */
-				url = '{{site.url}}{{page.url}}#headofpost';
-			}
-
-			if (url) {
-				window.location = url;
-			}
-		});
-	})
-</script>
-
-{% assign barsDTB='1' %}
-<script>
- /* <![CDATA[ */
- (new Bars()).init({
-	   pageWidth		:600,
-	   nodeId			:'bars',
-	   nodeWidth		:50,
-	   distanceToBottom	:{{barsDTB | plus: isshare| plus:  iscomments| times: 50 | plus: 125 }},
-	   hideRegionHeight	:-1,
-     text			:'<i class="fa fa-bars fa-2x down"></i>'
- });
- /* ]]> */
-</script>
-
-{% if page.share %}
-{% assign shareDTB='0' %}
-<script>
-/* <![CDATA[ */
-(new Share()).init({
-	pageWidth		:600,
-	nodeId			:'share',
-	nodeWidth		:50,
-	distanceToBottom	:{{ shareDTB| plus: iscomments| plus:isshare | times: 50 | plus: 125 }},
-	hideRegionHeight	:-1,
-        text			:'<i class="fa fa-share-alt fa-2x down"></i>'
-});
-/* ]]> */
-</script>
-{% endif %}
-
-{% if page.comments %}
-{% assign commentsDTB='0' %}
-<script>
-/* <![CDATA[ */
-(new Comment()).init({
-	pageWidth		:600,
-	nodeId			:'comment',
-	nodeWidth		:50,
-	distanceToBottom	:{{ commentsDTB| plus:iscomments | times: 50 | plus: 125 }},
-	hideRegionHeight	:-1,
-        text			:'<i class="fa fa-commenting-o fa-2x down"></i>'
-});
-/* ]]> */
-</script>
-{% endif %}
-
+  </div>
+  {% if page.share %}
+  <div id="baidusharebuttons" class="baidubutton">
+    {% include post-meta.html %}
+  </div>
+  {% endif %}
+  {% if page.comments %}{% include comment_giscus.md %}{% endif %}
+  {% include post-navigation.html %}
+  {% include floating-buttons.html %}
 </div>

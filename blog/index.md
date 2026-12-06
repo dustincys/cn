@@ -23,7 +23,7 @@ toc: yes
   <li class="listing-item">
 <div class="item">
    <div class="date" > <time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%Y-%m-%d" }}</time></div>
-    <div class="title" > <a href="{{ site.url }}{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></div>
+    <div class="title" > <a href="{{ post.url | absolute_url }}" title="{{ post.title }}">{{ post.title }}</a></div>
 </div>
   </li>
 {% endfor %}

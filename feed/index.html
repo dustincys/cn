@@ -7,17 +7,16 @@
   >
   <channel>
     <title>{{ site.author }}</title>
-    <atom:link href="{{ site.url }}/feed/" rel="self" type="application/rss+xml" />
-    <link>https://dustincys.github.com</link>
+    <atom:link href="{{ '/feed/' | absolute_url }}" rel="self" type="application/rss+xml" />
+    <link>{{ '/' | absolute_url }}</link>
     <lastBuildDate>{{ site.time | date_to_xmlschema }}</lastBuildDate>
-    <webMaster>yanshuoc@gmail.com</webMaster>
     {% for post in site.posts limit:10 %}
     <item>
       <title>{{ post.title | xml_escape }}</title>
-      <link>{{ site.url }}{{ post.url }}</link>
+      <link>{{ post.url | absolute_url }}</link>
       <pubDate>{{ post.date | date_to_xmlschema }}</pubDate>
       <author>{{ site.author }}</author>
-      <guid>{{ site.url }}{{ post.id }}</guid>
+      <guid>{{ post.id | absolute_url }}</guid>
       <content:encoded><![CDATA[{{ post.content }}]]></content:encoded>
     </item>
     {% endfor %}
