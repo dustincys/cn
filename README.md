@@ -26,7 +26,7 @@ python3 scripts/check_site.py _site
 
 - `_posts/` 保存文章，`_layouts/` 只组合模板；导航、页头、作者信息和浮动按钮在 `_includes/` 中共用。
 - `media/` 保存博客实际使用的 CSS、jQuery、Fancybox 和 Slick。`assets/` 保存本站脚本与广播字幕播放器。jQuery 全站只加载一次，Slick 仅在轮播页加载；布局检测播放器标记后统一加载一份广播播放器 CSS/JS，多段录音不重复加载。
-- 门户只共享 `/favicon.ico` 和 `/fontmin/` 中的字体，博客不再读取门户的 CSS/JS；修改字体时只需维护门户的一份文件。
+- 门户只共享同源的 `/favicon.ico` 和 `/fontmin/` 中的字体，博客不再读取门户的 CSS/JS；修改字体时只需维护门户的一份文件。字体地址不要写成绝对的 github.io 地址：保留自定义域名时，跨域 301 跳转会导致浏览器拒绝加载。
 - 图片与录音的 `https://media.yanshuo.site/...` 地址保持原样。
 - MathJax 直接使用原有版本 2.7.1 的完整 CDN 发行目录，省去仓库中仅作跳转的旧加载器；Font Awesome 和 Source Han 字体继续使用原有外部来源。
 - `/feed.xml` 为主 Atom 订阅源；保留 `/feed/` 的 RSS 内容兼容已有订阅者。因此不能将其改为 HTML 跳转或直接删除。
