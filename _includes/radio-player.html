@@ -2,7 +2,6 @@
 {% unless rp_audio contains '://' %}{% assign rp_audio = rp_audio | relative_url %}{% endunless %}
 {% assign rp_srt = include.srt %}
 {% unless rp_srt contains '://' %}{% assign rp_srt = rp_srt | relative_url %}{% endunless %}
-<link rel="stylesheet" href="{{ '/assets/css/radio-player.css' | relative_url }}">
 <section class="radio-srt-player" data-radio-player data-srt-url="{{ rp_srt | escape }}" aria-label="{{ include.title | default: '广播录音' | escape }}">
   <header class="rp-heading"><h3>{{ include.title | default: '广播录音' | escape }}</h3></header>
   <audio controls preload="metadata" src="{{ rp_audio | escape }}">你的浏览器不支持音频播放，请使用下方的录音链接。</audio>
@@ -18,4 +17,3 @@
   <div class="rp-links"><a href="{{ rp_audio | escape }}" download>录音文件</a><a href="{{ rp_srt | escape }}" download>SRT 字幕</a></div>
   <noscript><p>启用 JavaScript 可显示同步字幕；音频播放和文件链接仍可使用。</p></noscript>
 </section>
-<script defer src="{{ '/assets/js/radio-player.js' | relative_url }}"></script>

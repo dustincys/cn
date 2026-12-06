@@ -1,21 +1,3 @@
-@font-face {
-    font-family: 'Source Han Serif CN';
-    src: local('Source Han Serif CN'), local('Source Han Serif SC'),
-         local('Source Han Serif TC'), local('Source Han Serif TW'),
-         local('Source Han Serif'), local('Noto Serif CJK SC'), local('Songti SC'), local('SimSong'),
-         url('https://cdn.jsdelivr.net/gh/dustincys/cron/fonts/SourceHanSerifCN-SemiBold-ysc.woff2') format('woff2');
-    font-display: swap;
-}
-@font-face {
-    font-family: "SentyPea";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentyPea-ysc.woff2") format("woff2");
-    font-display: swap;
-}
-@font-face {
-    font-family: "SentySnow";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentySnowMountain-ysc.woff2") format("woff2");
-    font-display: swap;
-}
 #myname {font-weight: bold; font-family: 'SentySnow';}
 body{font-size:20px;font-family:'source-han-serif-sc','Source Han Serif SC','Source Han Serif CN','Source Han Serif TC','Source Han Serif TW','Source Han Serif','Songti SC','仿宋','FangSong','NSimSun',"Snippet","Hiragino Sans GB","Microsoft YaHei",Trebuchet,"Trebuchet MS",Tahoma,"Lucida Grande","Lucida Sans Unicode",Verdana,sans-serif;background-color:#ffffff;line-height:1.667}
 *{padding:0;margin: 0;border:none;outline:none;}
@@ -79,18 +61,6 @@ div.date, div.title{ display: inline; }
 div.item{ text-align:left; }
 .fa{ border:1px solid #ccc; color: #ccc; width:45px; height:45px; display:table-cell !important; text-align:center; vertical-align:middle; }
 .fa:hover{ background:#dadada; color:gray; }
-/*********************************************************\
- * baidu share
-\*********************************************************/
-.bdsharebuttonbox a{ width: 31px!important; height: 32px!important; margin: 0 6px 0 0!important; background: url(/slides/share_icon.png) no-repeat!important; padding-bottom: 0; border-bottom: none;}
-.bdsharebuttonbox a.bds_tsina { background-position: -36px 0!important; }
-.bdsharebuttonbox a.bds_renren { background-position: -108px 0!important; }
-.bdsharebuttonbox a.bds_qzone { background-position: 0 0!important; }
-.bdsharebuttonbox a.bds_tqq { background-position: -72px 0!important; }
-.bdsharebuttonbox a.bds_weixin { background-position: -179px 0!important; }
-.bdsharebuttonbox a.bds_more { background-position: -144px 0!important; }
-.shareto { max-width: 100%; display: block; }
-.shareto span { float: left; padding-right: 15px; line-height: 1.667; }
 .meta{ margin: 0.5em 1em 0.5em 1em; padding-left: 1.5em; border-left: 4px solid #D2D2D2; }
 .toc ul{ padding:0.5em 10px 0 0; margin-left: 0; }
 .toc li{ padding:0.5em 0px 0 0; margin-left: 0; direction: rtl;}
@@ -119,11 +89,6 @@ div.item{ text-align:left; }
 /* .cbp-spmenu, .cbp-spmenu-push { -webkit-transition: all 0.3s ease; -moz-transition: all 0.3s ease; transition: all 0.3s ease; } */
 /* Example media queries */
 /* @media screen and (max-height: 26.375em){ .cbp-spmenu-vertical { font-size: 90%; width: 190px; } .cbp-spmenu, .cbp-spmenu-push-toleft { left: -190px; }} */
-/* .miniAvata{ clear:both; display:block; margin-left: auto; margin-right: auto; border-radius: 25em; max-width: 30%; -webkit-animation-fill-mode: both; -moz-animation-fill-mode: both; -ms-animation-fill-mode: both; -o-animation-fill-mode: both; animation-fill-mode: both; -webkit-animation-duration: 0s; -moz-animation-duration: 0s; -ms-animation-duration: 0s; -o-animation-duration: 0s; animation-duration: 0s; -webkit-animation-duration: 1s; -moz-animation-duration: 1s; -ms-animation-duration: 1s; -o-animation-duration: 1s; animation-duration: 1s; } */
-#cbp-spmenu-s1:hover .miniAvata{ -webkit-transform-origin: topcenter; -moz-transform-origin: topcenter; -o-transform-origin: topcenter; transform-origin: topcenter; -webkit-animation-name: swing; -moz-animation-name: swing; -o-animation-name: swing; animation-name: swing; }
-@-webkit-keyframes swing { 10%, 20%, 30%, 40%,50%, 60%, 70%, 80%, 90%,100% { -webkit-transform-origin: topcenter; } 10%{ -webkit-transform: rotate(18deg);} 20% { -webkit-transform: rotate(-16deg); } 30%{-webkit-transform:rotate(14deg);} 40% { -webkit-transform: rotate(-12deg); } 50% { -webkit-transform: rotate(10deg); } 60% { -webkit-transform: rotate(-8deg); } 70% { -webkit-transform: rotate(6deg); } 80% { -webkit-transform: rotate(-4deg); } 90% { -webkit-transform: rotate(2deg); } 100% { -webkit-transform: rotate(0deg); } }
-@-moz-keyframes swing { 10%{ -moz-transform: rotate(18deg);} 20% { -moz-transform: rotate(-16deg); } 30%{-moz-transform:rotate(14deg);} 40% { -moz-transform: rotate(-12deg); } 50% { -moz-transform: rotate(10deg); } 60% { -moz-transform: rotate(-8deg); } 70% { -moz-transform: rotate(6deg); } 80% { -moz-transform: rotate(-4deg); } 90% { -moz-transform: rotate(2deg); } 100% { -moz-transform: rotate(0deg); } }
-@-o-keyframes swing { 10%{ -o-transform: rotate(18deg);} 20% { -o-transform: rotate(-16deg); } 30%{-o-transform:rotate(14deg);} 40% { -o-transform: rotate(-12deg); } 50% { -o-transform: rotate(10deg); } 60% { -o-transform: rotate(-8deg); } 70% { -o-transform: rotate(6deg); } 80% { -o-transform: rotate(-4deg); } 90% { -o-transform: rotate(2deg); } 100% { -o-transform: rotate(0deg); } }
 @keyframes swing { 10%{ transform: rotate(18deg);} 20% { transform: rotate(-16deg); } 30%{transform:rotate(14deg);} 40% { transform: rotate(-12deg); } 50% { transform: rotate(10deg); } 60% { transform: rotate(-8deg); } 70% { transform: rotate(6deg); } 80% { transform: rotate(-4deg); } 90% { transform: rotate(2deg); } 100% { transform: rotate(0deg); } }
 div.footnotes ol li p {padding: .2em 0;text-indent:0em;}
 html body div#container div.post ul li p, html body div#container div.post ol li p{text-indent: 0em;}

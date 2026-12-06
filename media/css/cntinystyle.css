@@ -1,21 +1,3 @@
-@font-face {
-    font-family: 'Source Han Serif CN';
-    src: local('Source Han Serif CN'), local('Source Han Serif SC'),
-         local('Source Han Serif TC'), local('Source Han Serif TW'),
-         local('Source Han Serif'), local('Noto Serif CJK SC'), local('Songti SC'), local('SimSong'),
-         url('https://cdn.jsdelivr.net/gh/dustincys/cron/fonts/SourceHanSerifCN-SemiBold-ysc.woff2') format('woff2');
-    font-display: swap;
-}
-@font-face {
-    font-family: "SentyPea";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentyPea-ysc.woff2") format("woff2");
-    font-display: swap;
-}
-@font-face {
-    font-family: "SentySnow";
-    src: url("https://cdn.jsdelivr.net/gh/dustincys/dustincys.github.com@master/fontmin/SentySnowMountain-ysc.woff2") format("woff2");
-    font-display: swap;
-}
 #myname {font-weight: bold; font-family: 'SentySnow';}
 #titlepages {font-weight: bold; font-family: 'SentyPea';}
 body{font-size: 20px;font-weight:500;line-height:1.667;font-family: 'source-han-serif-sc','Source Han Serif SC','Source Han Serif CN','Source Han Serif TC','Source Han Serif TW','Source Han Serif',"Snippet","Hiragino Sans GB",'Songti SC','仿宋','FangSong','NSimSun',"Microsoft YaHei",Trebuchet,"Trebuchet MS",Tahoma,"Lucida Grande","Lucida Sans Unicode", Verdana,sans-serif; color:#000000; background-color:#ffffff;}
@@ -49,7 +31,7 @@ hr.style1{border: 0;height: 1px;background-image: -webkit-linear-gradient(left, 
 nav{font-family:"Snippet","Microsoft YaHei",微软雅黑, Lucida Grande,Tahoma, sans-serif;font-weight:bold;font-size:1.1em;text-transform:uppercase;text-align:center;border-bottom:1px solid #cccccc;}
 a:hover{border-bottom:none}
 #bars,#share,#comment,#go-top{border-bottom:none;}
-nav a{display:block;padding:.2em 1em;color:#000000;border-bottom:none;}
+nav a{display:block;padding:.7em 1em;color:#000000;border-bottom:none;}
 nav a:hover{background-color:#4775E7;text-decoration:none;color:#f9f9f9;-webkit-transition:color .2s linear;}
 h1{font-family:'source-han-serif-sc','Source Han Serif SC','Source Han Serif CN','Source Han Serif TC','Source Han Serif TW','Source Han Serif',"楷体",sans-serif,'Snippet','Hiragino Sans GB','Songti SC','仿宋','FangSong','NSimSun',"Microsoft YaHei";font-size:1.6em;color:#000;}
 h2{font-family:'source-han-serif-sc','Source Han Serif SC','Source Han Serif CN','Source Han Serif TC','Source Han Serif TW','Source Han Serif',"Snippet","Hiragino Sans GB","楷体",sans-serif,'Snippet','Hiragino Sans GB','Songti SC','仿宋','FangSong','NSimSun',"Microsoft YaHei";font-size:1.4em;color:#111;padding:0.5em 0;}
@@ -70,18 +52,6 @@ div.item{ border: 1px solid #cccccc; padding: 1em 0 1em 0; }
 *  shut comment and button down *
 ********************************/
 fa.fa-angle-double-up.fa-2x {display: none;}
-/*********************************************************\
- * baidu share
-\*********************************************************/
-.bdsharebuttonbox a{ width: 31px!important; height: 32px!important; margin: 0 6px 0 0!important; background: url(/slides/share_icon.png) no-repeat!important; padding-bottom: 0; border-bottom: none;}
-.bdsharebuttonbox a.bds_tsina { background-position: -36px 0!important; }
-.bdsharebuttonbox a.bds_renren { background-position: -108px 0!important; }
-.bdsharebuttonbox a.bds_qzone { background-position: 0 0!important; }
-.bdsharebuttonbox a.bds_tqq { background-position: -72px 0!important; }
-.bdsharebuttonbox a.bds_weixin { background-position: -179px 0!important; }
-.bdsharebuttonbox a.bds_more { background-position: -144px 0!important; }
-.shareto { padding-top: 1em; max-width: 100%; display: block; border-top: 1px solid #cccccc; }
-.shareto span { padding-right: 15px; line-height: 32px; }
 .meta{ margin: 0.5em 1em 1.5em 1em; padding-left: 1.5em; border-left: 4px solid #D2D2D2; }
 .toc > ul{ padding:0.4em 0em 0em 0em; }
 .toc > ul > li{ padding:0.4em 0em 0em 0em; }
@@ -89,7 +59,7 @@ fa.fa-angle-double-up.fa-2x {display: none;}
 /* hidden menu  */
 .ubutton{ display: none; }
 .container{ text-align: right; margin-top: -1.1em; }
-#showRightPush{ color: #d2d2d2; background: white; border: 1px solid #d2d2d2; padding: 2px;}
+#showRightPush{ color: #d2d2d2; background: white; }
 .cbp-spmenu { position: fixed;}
 .cbp-spmenu h3 { color: #afdefa; font-size: 1.9em; padding: 20px; margin: 0; font-weight: 300; background: #0d77b6; }
 .cbp-spmenu a { display: block; font-weight: 300; }
@@ -108,7 +78,6 @@ fa.fa-angle-double-up.fa-2x {display: none;}
 .cbp-spmenu, .cbp-spmenu-push { -webkit-transition: all 0.3s ease; -moz-transition: all 0.3s ease; transition: all 0.3s ease; }
 /* Example media queries */
 @media screen and (max-height: 26.375em){ .cbp-spmenu-vertical { font-size: 90%; width: 190px; } .cbp-spmenu-left, .cbp-spmenu-push-toleft { left: -190px; } .cbp-spmenu { right: -190px; } .cbp-spmenu-push-toright { left: 190px; } }
-.miniAvata{ clear:both; display:block; margin-left: auto; margin-right: auto; border-radius: 25em; max-width: 30%; }
 .down{display:none !important;}
 .fa-2x {display: none !important;}
 .MathJax_Display{overflow:auto;}

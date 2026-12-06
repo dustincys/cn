@@ -12,9 +12,26 @@ kramdown:
                 line_numbers: false
 
 permalink: /:year/:month/:title/
-url: https://dustincys.github.io/cn
+url: https://dustincys.github.io
+baseurl: /cn
 homepage: https://dustincys.github.io
 author: 石见 石页
 highlighter: rouge
 plugins:
+  - jekyll-feed
+
+# Keep maintenance files out of the published site.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - notes
+  - scripts
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache
+
+# GitHub Pages permits jekyll-feed; make local --safe builds equivalent.
+whitelist:
   - jekyll-feed

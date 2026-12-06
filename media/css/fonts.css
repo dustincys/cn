@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Source Han Serif CN';
+    src: local('Source Han Serif CN'), local('Source Han Serif SC'),
+         local('Source Han Serif TC'), local('Source Han Serif TW'),
+         local('Source Han Serif'), local('Noto Serif CJK SC'), local('Songti SC'), local('SimSong'),
+         url('https://cdn.jsdelivr.net/gh/dustincys/cron/fonts/SourceHanSerifCN-SemiBold-ysc.woff2') format('woff2');
+    font-display: swap;
+}
+@font-face {
+    font-family: "SentyPea";
+    src: url("https://dustincys.github.io/fontmin/SentyPea-ysc.woff2") format("woff2");
+    font-display: swap;
+}
+@font-face {
+    font-family: "SentySnow";
+    src: url("https://dustincys.github.io/fontmin/SentySnowMountain-ysc.woff2") format("woff2");
+    font-display: swap;
+}

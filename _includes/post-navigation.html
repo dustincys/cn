@@ -1,0 +1,28 @@
+<script type="text/javascript">
+	$(function(){
+		$(document).keydown(function(e) {
+			if (e.target.nodeName.toUpperCase() != 'BODY') return;
+			var url = false;
+			if (e.which == 37 || e.which == 72) {  // Left arrow and H
+				{% if page.previous %}
+				url = {{ page.previous.url | absolute_url | jsonify }};
+				{% endif %}
+			}
+			else if (e.which == 39 || e.which == 76) {  // Right arrow and L
+				{% if page.next %}
+				url = {{ page.next.url | absolute_url | jsonify }};
+				{% endif %}
+			}else if (e.which == 83){// S
+				url = '#baidusharebuttons';
+			}else if (e.which == 67){// C
+				  url = '#comment_thread';
+			}else if (e.which == 80){// P
+				url = '#headofpost';
+			}
+
+			if (url) {
+				window.location = url;
+			}
+		});
+	})
+</script>

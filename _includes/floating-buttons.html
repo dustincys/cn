@@ -1,0 +1,28 @@
+{% assign share_count = 0 %}
+{% assign comment_count = 0 %}
+{% if page.share %}{% assign share_count = 1 %}{% endif %}
+{% if page.comments %}{% assign comment_count = 1 %}{% endif %}
+<script>
+  (new Bars()).init({
+    nodeId: 'bars',
+    distanceToBottom: {{ share_count | plus: comment_count | plus: 1 | times: 50 | plus: 125 }},
+    hideRegionHeight: -1,
+    text: '<i class="fa fa-bars fa-2x down"></i>'
+  });
+  {% if page.share %}
+  (new Share()).init({
+    nodeId: 'share',
+    distanceToBottom: {{ share_count | plus: comment_count | times: 50 | plus: 125 }},
+    hideRegionHeight: -1,
+    text: '<i class="fa fa-share-alt fa-2x down"></i>'
+  });
+  {% endif %}
+  {% if page.comments %}
+  (new Comment()).init({
+    nodeId: 'comment',
+    distanceToBottom: {{ comment_count | times: 50 | plus: 125 }},
+    hideRegionHeight: -1,
+    text: '<i class="fa fa-commenting-o fa-2x down"></i>'
+  });
+  {% endif %}
+</script>
