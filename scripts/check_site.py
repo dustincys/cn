@@ -75,6 +75,8 @@ def check(site, baseurl):
     for css in site.rglob('*.css'):
         context = baseurl + '/' + css.relative_to(site).as_posix()
         for url in re.findall(r'url\(\s*[\'\"]?([^\)\'\"\s]+)', css.read_text()):
+            if '/fontmin/' in url and urlsplit(url).netloc:
+                errors.add(f'Shared font crosses origins and may redirect: {context} -> {url}')
             if not url.startswith('data:'):
                 target(url, context)
     for filename in ['feed.xml', 'feed/index.html']:
