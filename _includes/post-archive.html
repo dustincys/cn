@@ -1,0 +1,31 @@
+<div id='tag_cloud'>
+{% for group in include.groups %}
+<a href="#{{ group[0] }}" title="{{ group[0] }}" rel="{{ group[1].size }}">{{ group[0] }}{% if include.show_count %} ({{ group[1].size }}){% endif %}</a>
+{% endfor %}
+</div>
+
+<ul class="listing">
+{% for group in include.groups %}
+  <li class="listing-seperator" id="{{ group[0] }}">{{ group[0] }}</li>
+{% for post in group[1] %}
+<li class="listing-item">
+<div class="item">
+<div class="date" > <time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%Y-%m-%d" }}</time></div>
+<div class="title" > <a href="{{ post.url | absolute_url }}" title="{{ post.title }}">{{ post.title }}</a></div>
+</div>
+</li>
+{% endfor %}
+{% endfor %}
+</ul>
+
+<script src="{{ '/assets/js/jquery.tagcloud.js' | relative_url }}" type="text/javascript" charset="utf-8"></script>
+<script language="javascript">
+$.fn.tagcloud.defaults = {
+    size: {start: 1, end: 1, unit: 'em'},
+      color: {start: '#888888', end: '#0000ff'}
+};
+
+$(function () {
+    $('#tag_cloud a').tagcloud();
+});
+</script>
