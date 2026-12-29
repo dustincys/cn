@@ -28,7 +28,7 @@ share: yes
 
 或者动态的：
 
-<iframe width="100%" height="400" frameborder="0" scrolling="no" src="https://slide.yanshuo.site/plotly/3DHeart/"></iframe>
+<iframe width="100%" height="400" frameborder="0" scrolling="no" src="https://slide.yanshuo.site/standalone-html/3DHeart/"></iframe>
 
 #### 代码
 
