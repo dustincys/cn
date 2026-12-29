@@ -28,7 +28,7 @@ share: yes
 
 或者动态的：
 
-<iframe width="100%" height="400" frameborder="0" scrolling="no" src="https://dustincys.github.io/slides/3DHeart.html"></iframe>
+<iframe width="100%" height="400" frameborder="0" scrolling="no" src="https://slide.yanshuo.site/3DHeart/"></iframe>
 
 #### 代码
 
