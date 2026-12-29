@@ -16,7 +16,6 @@ share: yes
 
 问题马上就来了，贝叶斯网络是怎么发现变量之间的关系的？
 仅了解贝叶斯公式远远不够充分理解贝叶斯网络实质。
-<img src="https://2s66lw.blu.livefilestore.com/y2pNiXhG2EtuGyeEIBcuntEYUy4ryMPp-ay3g4ZHVtSVB8IERVo0zKK72YC9nxcoy5t3vJhXFU2zKtZeRZFFyPkcqirv66ykW6yWDeTYIoggXg/bayesiandata.png" alt="一堆原始数据" width="300"/> 
 现在我们有一堆数据，如上图所示，如何发现$$x_1$$，$$x_2$$，$$x_3$$之间的关系？
 或者说下面的模型中，哪一个是最有可能的？
 

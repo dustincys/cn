@@ -20,19 +20,13 @@ toc: no
 首先，这个雷鸟信息提示，每天从早到晚多的时候蹦出来100多个未读信息，如果点开一条一条看吧，感兴趣的文章很少，是浪费时间；
 不点开看吧，有用的文章就错过了。
 
-<a class="fancybox" rel="gallery1" href="https://2s66lw.bl3301.livefilestore.com/y2p3nPjOnVGzb7xkySSvPmF9CeGsLxryKY3GHZf0a3F4tG1Du14oVOG9R2xNu0y5p3xvypb3cH2z4_vkO6IRTAavJhUphUbWfkSed6IzsiUOctrVhyesImj-5W6sVNKH9k5ht_Rn-9QJEJ-mifbADst7Q/thunderhint.png" title="雷鸟信息提示"><img src="https://2s66lw.bl3301.livefilestore.com/y2p3nPjOnVGzb7xkySSvPmF9CeGsLxryKY3GHZf0a3F4tG1Du14oVOG9R2xNu0y5p3xvypb3cH2z4_vkO6IRTAavJhUphUbWfkSed6IzsiUOctrVhyesImj-5W6sVNKH9k5ht_Rn-9QJEJ-mifbADst7Q/thunderhint.png" alt="雷鸟信息提示" /></a>
-
 另外，如下图雷鸟界面所示，一年时间差不多，“Bioinformatics” 目录中积累900多个未读，有的还积累了1000多个，一条一条读要读到猴年马月？
-
-<a class="fancybox" rel="gallery1" href="https://2s66lw.bl3301.livefilestore.com/y2pwg3jZbzYUGes5pXEb6aNYyAnwCVwQuzkHUeYgnHqrVr31i0fy7ANHQGK3sfuTzJq_jr6JlyM37SzO1EuBZ49dlAhyfbCCCqui0eBOe7A_Jf1NJZRn3RLguiEhEofqdPKe9MXWYyU4s4cQThF_tsQIQ/thunderbird.png" title="雷鸟界面"><img src="https://2s66lw.bl3301.livefilestore.com/y2pwg3jZbzYUGes5pXEb6aNYyAnwCVwQuzkHUeYgnHqrVr31i0fy7ANHQGK3sfuTzJq_jr6JlyM37SzO1EuBZ49dlAhyfbCCCqui0eBOe7A_Jf1NJZRn3RLguiEhEofqdPKe9MXWYyU4s4cQThF_tsQIQ/thunderbird.png" alt="雷鸟界面" /></a>
 
 这怎么能是计算机专业书呆所能忍受？
 于是[newsbeuter](http://www.newsbeuter.org/ "newsbeuter")大杀器横空出世！
 这是一种宝刀屠龙，杀敌如麻，歇斯底里，快意恩仇的感觉！！！
 newsbeuter是个终端用户接口的软件，这货即优雅又精湛，其划时代的意义足够与[mutt](http://www.ctex.org/documents/shredder/comp.html "mutt")之类强大计算机工具相媲美。
 有一些人士称之为[rss阅读器里的mutt](https://news.ycombinator.com/item?id=8326813)。
-
-<a class="fancybox" rel="gallery1" href="https://2s66lw.bl3301.livefilestore.com/y2pPLGSxB1EwSVBe4Xc2mfCEJ8Ap9ue3HuSwgK7E543O_IQ3od7nouwNValZB8GWlfZpFbudr9coDPsUbrRphVgqOxWHlJiJjkdZcf_qwtcSkhaXq04H-89v0R_oEvxxXn0hYCWNA-EN_rYQuTOsV0-bA/newsbeuter.png" title="newsbeuter界面"><img src="https://2s66lw.bl3301.livefilestore.com/y2pPLGSxB1EwSVBe4Xc2mfCEJ8Ap9ue3HuSwgK7E543O_IQ3od7nouwNValZB8GWlfZpFbudr9coDPsUbrRphVgqOxWHlJiJjkdZcf_qwtcSkhaXq04H-89v0R_oEvxxXn0hYCWNA-EN_rYQuTOsV0-bA/newsbeuter.png" alt="newsbeuter界面" /></a>
 
 现在书呆可以：
 

@@ -13,8 +13,6 @@ share: yes
 他是一个什么样的人，所知者不多。
 但见过他的人有很多。
 
-<a class="fancybox" rel="gallery1" href="https://2s66lw.bl3301.livefilestore.com/y2pbHr3pcbanMoCiybxnhUzAtKSkyZViAgpBQJEe6Q0UuE12NwGoiZ4kzxKVeZeeu0Ox8SF96--CaFBEPhYEX67IPSO0B7XqrL0VAjBTAxu30A/gbdg.jpg" title="大哥"><img src="https://2s66lw.bl3301.livefilestore.com/y2pbHr3pcbanMoCiybxnhUzAtKSkyZViAgpBQJEe6Q0UuE12NwGoiZ4kzxKVeZeeu0Ox8SF96--CaFBEPhYEX67IPSO0B7XqrL0VAjBTAxu30A/gbdg.jpg" alt="大哥" /></a>
-
 耿斌大哥到底是一个什么样的人？
 他是一个在上个世纪八十年代末参加4次高考4次落榜的人。
 他是一个精通两种语言并且没有大学文凭的现代人。
